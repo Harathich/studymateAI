@@ -3,3 +3,5 @@ uvicorn
 python-multipart
 pypdf
 python-pptx
+google-genai
+pydantic-settings
